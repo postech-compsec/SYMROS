@@ -1,0 +1,15 @@
+.git
+.vscode
+llvm-project
+
+# local build outputs (rebuilt inside the image)
+SYMROS/symcc/build
+SYMROS/symcc/build_check
+SYMROS/clang-util/build
+SYMROS/ros-nodds/build-conc
+SYMROS/ros-nodds/build-sym
+SYMROS/log
+workspace/*/build
+workspace/*/install
+workspace/*/log
+**/__pycache__
